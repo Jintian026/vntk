@@ -1,0 +1,168 @@
+{
+    "start": {
+        "character": "灵梦",
+        "dialogue": "（哈欠）最近日子过得太平静了，连个妖怪都没有。",
+        "sprite": "rm00.png",
+        "background": "Jinja.png",
+        "bgm": "th07_02.mp3",
+        "next": "scene_2"
+    },
+    "scene_2": {
+        "character": "（系统）",
+        "dialogue": "在清理神社地板时，你发现一块松动的木板下藏着一卷古老的羊皮纸。",
+        "next": "scene_3"
+    },
+    "scene_3": {
+        "character": "灵梦",
+        "dialogue": "这是什么？上面的文字像是古老的博丽语，完全看不懂。难道是古老的供奉记录？",
+        "sprite": "rm00.png",
+        "next": "scene_4"
+    },
+    "scene_4": {
+        "character": "（我）",
+        "dialogue": "找遍了神社的书籍，都无法解读这卷轴。我们应该去找识货的人。",
+        "next": "scene_5"
+    },
+    "scene_5": {
+        "character": "灵梦",
+        "dialogue": "哼，能解读这种古老卷轴的，除了那个爱操心的历史老师慧音，还能有谁？我们去人间之里！",
+        "next": "choice_1"
+    },
+    "choice_1": {
+        "character": "（系统）",
+        "dialogue": "如何让慧音老师帮你解读卷轴？",
+        "choices": [
+            ["支付‘润笔费’，以礼相求", "path_A_bribe"],
+            ["用武力威胁，让她赶快帮忙", "path_B_threat"]
+        ]
+    },
+    
+    
+
+    "path_A_bribe": {
+        "character": "灵梦",
+        "dialogue": "（不情愿地）这是我攒了一半的零钱。慧音，请你帮忙解读一下这卷轴。",
+        "sprite": "rm00.png",
+        "background": "Village.jpg",
+        "next": "path_A_keine"
+    },
+    "path_A_keine": {
+        "character": "慧音",
+        "dialogue": "（新角色）嗯……看在你有礼貌又肯付费的份上，我立刻给你翻译。这卷轴描述了一场即将来临的‘影之晦’。",
+        "sprite": "keine00.png",
+        "bgm": "th07_04.mp3",
+        "next": "rejoin_1"
+    },
+    
+
+    "path_B_threat": {
+        "character": "灵梦",
+        "dialogue": "少啰嗦，慧音！赶快给我翻译这东西，否则我就……",
+        "sprite": "rm00.png",
+        "next": "path_B_keine"
+    },
+    "path_B_keine": {
+        "character": "慧音",
+        "dialogue": "（生气）真是粗鲁！翻译需要特殊的墨水，材料在我家地下室，你自己去拿！否则免谈！",
+        "sprite": "keine00.png",
+        "bgm": "th07_04.mp3",
+        "next": "path_B_fetch"
+    },
+    "path_B_fetch": {
+        "character": "（系统）",
+        "dialogue": "你和灵梦费劲周折找到墨水，交给慧音后，她终于开始翻译。这卷轴描述了一场即将来临的‘影之晦’。",
+        "next": "rejoin_1"
+    },
+    
+    
+
+    "rejoin_1": {
+        "character": "慧音",
+        "dialogue": "‘影之晦’会在日落时分出现，持续两小时，它将从最神圣的容器中，窃取其所有的颜色。",
+        "sprite": "keine00.png",
+        "next": "scene_7"
+    },
+    "scene_7": {
+        "character": "灵梦",
+        "dialogue": "窃取颜色？这听起来像是个无聊的恶作剧，但我可不想让我的神社出什么乱子！",
+        "sprite": "rm00.png",
+        "background": "Jinja.png",
+        "bgm": "th07_03.mp3",
+        "next": "scene_8"
+    },
+    "scene_8": {
+        "character": "魔理沙",
+        "dialogue": "（突然出现）影之晦？有趣！我猜它针对的是你那个花里胡哨的赛钱箱吧？",
+        "sprite": "mr00.png",
+        "next": "choice_2"
+    },
+    
+    
+
+    "choice_2": {
+        "character": "（我）",
+        "dialogue": "‘最神圣的容器’指的是什么？时间不多了，必须做出判断！",
+        "choices": [
+            ["是神社的赛钱箱，它装载着人们的愿望和信仰。", "path_C_correct"],
+            ["是灵梦最常用的法器：御币（Gohei）。", "path_D_wrong"],
+            ["是灵梦最心爱的红色蝴蝶结。", "path_E_wrong_2"]
+        ]
+    },
+    
+    
+
+    "path_C_correct": {  
+        "character": "灵梦",
+        "dialogue": "赛钱箱！快，魔理沙，用你的魔法掩盖它！",
+        "sprite": "rm00.png",
+        "next": "climax_good"
+    },
+    "climax_good": {
+        "character": "（系统）",
+        "dialogue": "在你们合力保护下，‘影之晦’的力量被限制住了。最终，它只让赛钱箱的底部褪去了一点颜色。",
+        "background": "Jinja.png",
+        "next": "end_good"
+    },
+    "end_good": {
+        "character": "灵梦",
+        "dialogue": "呼，还好及时，谢谢你！下次我请你喝茶，但不是玉露茶。",
+        "sprite": "rm00.png",
+        "next": "end_final"
+    },
+    
+
+    "path_D_wrong": {
+        "character": "魔理沙",
+        "dialogue": "御币？太无聊了！你在磨蹭什么，影之晦已经发动了！",
+        "sprite": "mr00.png",
+        "next": "climax_bad"
+    },
+    "path_E_wrong_2": {
+        "character": "灵梦",
+        "dialogue": "蝴蝶结？它哪算什么容器！糟了，来不及了！",
+        "sprite": "rm00.png",
+        "next": "climax_bad"
+    },
+    "climax_bad": {
+        "character": "（系统）",
+        "dialogue": "由于判断失误，当你们赶到赛钱箱前时，一切已经发生。",
+        "background": "Jinja.png",
+        "next": "end_bad"
+    },
+    "end_bad": {
+        "character": "灵梦",
+        "dialogue": "我的……我的赛钱箱！它完全变成了灰白色！这下子，神社看起来更穷了！这都怪你！",
+        "sprite": "rm00.png",
+        "next": "end_final"
+    },
+
+
+ 
+    "end_final": {
+        "character": "（系统）",
+        "dialogue": "无论如何，一场小小的危机被解决了。你成功在幻想乡的历史上留下了（或没有留下）痕迹。",
+        "background": "Jinja.png",
+        "bgm": "th07_20.mp3"
+    
+    }
+}
